@@ -231,3 +231,4 @@ n["@Arklion"] = {"Arklion", "|cFF0000Ar|r|cFFC400kli|r|cFF0000on|r"}
 n["@BooBoowe"] = {"BooBoowe", "|cb203fdB|r|cbd07fbo|r|cc80af9o|r|cd30ef8B|r|cde11f6o|r|ce914f4o|r|cf418f2w|r|cff1bf0e|r"}
 n["@Notagarami"] = {"notagarami", "|c6e6864notagarami|r"}
 n["@corrupterofworld"] = {"corrupter", "|cc00000c|r|cb80000o|r|cb10000r|r|ca90000r|r|ca10000u|r|c990000p|r|c920000t|r|c8a0000e|r|c820000r|r"}
+n["@D3afsquad"] = {"D3afsquad", "|c0485ebD|r|c0794e73|r|c0ba4e3a|r|c0eb3dff|r|c12c2dbs|r|c15d1d7q|r|c19e1d3u|r|c1cf0cfa|r|c20ffcbd|r"}
