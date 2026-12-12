@@ -239,3 +239,4 @@ n["@VexedByMe"] = {"Vex", "|c2eaa60V|r|c5c55b0e|r|c8a00ffx|r"}
 n["@anomaliy"] = {"anomaliy", "|c28bfffa|r|c26b6ffn|r|c25aeffo|r|c24a6ffm|r|c229dffa|r|c2195ffl|r|c1f8cffi|r|c1e84ffy|r"}
 n["@FetterZwanni"] = {"FetterZwanni", "|c33b87fF|r|c45bf8ae|r|c58c596t|r|c6acca1t|r|c7dd2ade|r|c8fd9b8r|r|ca2dfc4Z|r|cb4e5cfw|r|cc7ecdba|r|cd9f2e6n|r|cecf9f2n|r|cfefffdi|r"}
 n["@GoldenDisciple1"] = {"GoldenDisciple1", "|cff0014GoldenDisciple1|r"}
+n["@iTzNelson"] = {"iTzNelson", "|ce31928i|r|cc63343T|r|caa4c5ez|r|c8e6579N|r|c717f93e|r|c5598ael|r|c39b1c9s|r|c1ccbe4o|r|c00e4ffn|r"}
