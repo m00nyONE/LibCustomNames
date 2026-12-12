@@ -99,3 +99,4 @@ n["@deus_decky"] = {"dehe", "|c009A44d|r|c004CAF5e|r|c002E8B57h|r|c00006400e|r"}
 n["@hellmxrry"] = {"hellmxrry", "|c000000hellmxrry|r"}
 n["@Kevin9x_"] = {"Kevin", "|cffb108Ke|r|cff893cv|r|cff6170i|r|cff38a4n|r"}
 n["@x-Alysia"] = {"Alysia", "|c84a8ffAlysia|r"}
+n["@Vendetta_45_"] = {"Vendetta45", "|cae00ffV|r|c9e0fffe|r|c8e1fffn|r|c7f2effd|r|c6f3effe|r|c5f4dfft|r|c4f5dfft|r|c3f6cffa|r|c2f7cff|r|c208bff4|r|c109bff5|r|c00aaff|r"}
