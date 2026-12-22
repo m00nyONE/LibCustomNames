@@ -243,3 +243,4 @@ n["@iTzNelson"] = {"iTzNelson", "|ce31928i|r|cc63343T|r|caa4c5ez|r|c8e6579N|r|c7
 n["@OneMoreBort"] = {"OneMoreBort", "|cedeefbO|r|ce4ddfcn|r|cdaccfce|r|cd0bbfcM|r|cc7aafdo|r|cbd99fdr|r|cb488fee|r|caa77feB|r|ca066feo|r|c9755ffr|r|c8d44fft|r"}
 n["@Anyammis"] = {"Anyammis", "|c3b8686A|r|c569b8fn|r|c72b197y|r|c8dc6a0a|r|ca8dba8m|r|cabe6c5m|r|caff1e2i|r|cb2fcffs|r"}
 n["@SvenSpectral"] = {"SvenSpectral", "|cae0916S|r|cbd121dv|r|ccc1a23e|r|cdb2329n|r|ce92b2fS|r|cf83335p|r|cf83335e|r|ce92b2fc|r|cdb2329t|r|ccc1a23r|r|cbd121da|r|cae0916l|r"}
+n["@Kit0glav"] = {"Kitoglav", "|c8030d4K|r|c793cd8i|r|c7148dct|r|c6a54e1o|r|c625fe5g|r|c5a6be9l|r|c5377eda|r|c4b83f1v|r"}
