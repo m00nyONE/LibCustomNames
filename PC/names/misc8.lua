@@ -251,3 +251,6 @@ n["@INSANE-KANE"] = {"INSANE-KANE", "|c4036a6I|r|c534aafN|r|c665eb8S|r|c7972c1A|
 n["@Nefetiri"] = {"Nefetiri", "|c008800N|r|c009900e|r|c00aa00f|r|c00bb00e|r|c00cc00t|r|c00dd00i|r|c00ee00r|r|c00ff00i|r"}
 n["@AvesoloM"] = {"AvesoloM", "|c35b932A|r|c4cc33av|r|c62cd42e|r|c78d74as|r|c8ee152o|r|ca5eb5al|r|cbbf562o|r|cd1ff6aM|r"}
 n["@Arusai"] = {"Arusai", "|c10d8ffA|r|c20c8ffr|r|c31b7ffu|r|c41a6ffs|r|c5196ffa|r|c6185ffi|r"}
+n["@El_Breas"] = {"El_Breas", "|cFF6000E|r|cFF8000l|r|cFF8000_|r|cFFA000B|r|cFFC000r|r|cFFE000e|r|cFFE000a|r|cFFFF00s|r"}
+n["@Caciquilla"] = {"Caciquilla", "|cFF0000C|r|cFF8000a|r|cFFFF00c|r|c80FF00i|r|c00FF00q|r|c00FF00u|r|c00FFFFi|r|c0080FFl|r|c8000FFl|r|cFF00FFa|r"}
+n["@requerey"] = {"requerey", "|cFF6000r|r|cFF8000e|r|cFF8000q|r|cFFA000u|r|cFFC000e|r|cFFE000r|r|cFFE000e|r|cFFFF00y|r"}
