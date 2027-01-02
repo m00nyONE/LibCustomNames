@@ -166,6 +166,7 @@ n["@KaoThiC"] = {"KaoThiC", "|cffffffK|r|cff0000a|r|cc20000o|r|cbd0000T|r|c8f000
 n["@rizukii"] = {"rizukii", "|cff6991r|r|cff7094i|r|cff7696z|r|cff7c98u|r|cff829ak|r|cff899di|r|cff8f9fi|r"}
 n["@xDeathroar"] = {"Deathroar", "|c296ebeD|r|c407cace|r|c568b9ba|r|c6d9a89t|r|c84a877h|r|c9bb765r|r|cb1c654o|r|cc8d442a|r|cdfe330r|r"}
 n["@khaleeki"] = {"khaleeki", "|c7aefd1k|r|c8dded5h|r|ca0ced8a|r|cb3bddcl|r|cc6addfe|r|cd99ce2e|r|cec8ce6k|r|cff7be9i|r"}
+n["@mxdwillyou"] = {"mxdwillyou", "|cFFB2DBm|r|cFFA6CEx|r|cFF99C1d|r|cFF8DB4w|r|cFF80A7i|r|cFF86AAl|r|cFF9DBBl|r|cFFB4CCy|r|cFFCCDEo|r|cFFE3EFu|r"}
 n["@ScarGard12"] = {"ScarGard12", "|ce171f6S|r|cd67df2c|r|cca89eda|r|cbf95e9r|r|cb4a2e4G|r|ca9aedfa|r|c9ebadbr|r|c92c6d6d|r|c87d2d21|r|c7cdecd2|r"}
 n["@Banira'Ai"] = {"Baniяa.*:･°", "|cfeebd7B|r|ce8e1dda|r|cd3d7e4n|r|cbdcdeai|r|ca8c3f1я|r|c92b9f7a|r|c96aff9.|r|c9aa4fa*|r|c9d9afc:|r|ca18ffd･|r|ca585ff°|r"}
 n["@HondaForLife"] = {"HondaForLife", "|c15eafeH|r|c2bd4feo|r|c40bffen|r|c55aafed|r|c6a95fea|r|c7f7fffF|r|c956affo|r|caa55ffr|r|cbf40ffL|r|cd52affi|r|cea15fff|r|cff00ffe|r"}
